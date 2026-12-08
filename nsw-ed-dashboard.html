@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NSW emergency department activity</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #eef4f4; color: #153136; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 1060px; margin: auto; padding: clamp(16px, 5vw, 50px); }
+  h1 { font-size: clamp(1.9rem, 5vw, 3.5rem); line-height: 1.04; letter-spacing: -.05em; margin: .4em 0; }
+  h2 { font-size: 1.15rem; margin: 0 0 1rem; }
+  p { color: #3e6066; }
+  .cards, .panels { display: grid; gap: 14px; margin: 20px 0; }
+  .cards { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+  .panels { grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); }
+  section, .card { background: white; border: 1px solid #d3e3e4; border-radius: 14px; padding: 18px; }
+  .card strong { font-size: 1.9rem; display: block; color: #075f60; }
+  .bar { display: grid; grid-template-columns: 4.5rem 1fr 5rem; align-items: center; gap: 8px; margin: .62rem 0; }
+  meter { width: 100%; accent-color: #147a78; }
+  meter::-webkit-meter-optimum-value { background: #147a78; }
+  ul { padding: 0; margin: 0; list-style: none; }
+  li { display: grid; grid-template-columns: 1fr auto 4.2rem; gap: 8px; padding: .28rem 0; }
+  .bar strong, li span:last-child, td { text-align: right; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  th, td { padding: .6rem; border-bottom: 1px solid #d3e3e4; }
+  th { text-align: left; }
+  a { color: #075f60; }
+</style>
+<main>
+  <header>
+    <p>NSW public hospital reporting · Latest included quarter 2026-Q1</p>
+    <h1>Emergency department activity</h1>
+    <p>Selected statewide quarters from the Bureau of Health Information.</p>
+  </header>
+  <div class="cards">
+    <div class="card">ED attendances<strong>791,987</strong></div>
+    <div class="card">Emergency presentations<strong>775,755</strong></div>
+    <div class="card">Arrivals by ambulance<strong>199,525</strong></div>
+  </div>
+  <div class="panels">
+    <section><h2>Attendances by quarter</h2><div class="bar"><span>2024-Q4</span><meter min="0" max="820009" value="802527" aria-label="2024-Q4 attendances"></meter><strong>802,527</strong></div><div class="bar"><span>2025-Q1</span><meter min="0" max="820009" value="785086" aria-label="2025-Q1 attendances"></meter><strong>785,086</strong></div><div class="bar"><span>2025-Q4</span><meter min="0" max="820009" value="820009" aria-label="2025-Q4 attendances"></meter><strong>820,009</strong></div><div class="bar"><span>2026-Q1</span><meter min="0" max="820009" value="791987" aria-label="2026-Q1 attendances"></meter><strong>791,987</strong></div></section>
+    <section><h2>Triage mix · 2026-Q1</h2><ul><li><span>Resuscitation</span><strong>6,615</strong><span>0.85%</span></li><li><span>Emergency</span><strong>128,863</strong><span>16.61%</span></li><li><span>Urgent</span><strong>308,704</strong><span>39.79%</span></li><li><span>Semi-urgent</span><strong>273,880</strong><span>35.30%</span></li><li><span>Non-urgent</span><strong>57,693</strong><span>7.44%</span></li></ul></section>
+  </div>
+  <section class="table">
+    <h2>Quarterly activity</h2>
+    <table><thead><tr><th scope="col">Quarter</th><th scope="col">Attendances</th>
+      <th scope="col">Presentations</th><th scope="col">Ambulance arrivals</th>
+      <th scope="col">Attendances YoY</th></tr></thead><tbody><tr><th scope="row">2024-Q4</th><td>802,527</td><td>786,812</td><td>196,617</td><td>—</td></tr><tr><th scope="row">2025-Q1</th><td>785,086</td><td>769,443</td><td>190,894</td><td>—</td></tr><tr><th scope="row">2025-Q4</th><td>820,009</td><td>804,260</td><td>200,848</td><td>+2.18%</td></tr><tr><th scope="row">2026-Q1</th><td>791,987</td><td>775,755</td><td>199,525</td><td>+0.88%</td></tr></tbody></table>
+    <p>Year-on-year changes match the same calendar quarter. A dash indicates a missing comparison.</p>
+  </section>
+  <footer><p>Source · NSW Bureau of Health Information, Healthcare Quarterly · <a href="https://www.bhi.nsw.gov.au/__data/assets/pdf_file/0003/1039935/BHI_HQ63_Oct-Dec2025_Report.pdf#page=30">BHI report for 2025-Q4</a> · <a href="https://www.bhi.nsw.gov.au/__data/assets/pdf_file/0003/1052787/BHI_HQ64_JanMar2026_Report.pdf#page=35">BHI report for 2026-Q1</a></p></footer>
+</main>
+</html>
