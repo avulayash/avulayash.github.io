@@ -23,11 +23,37 @@
     <section class="project-index" id="project-index" aria-labelledby="index-title">
       <h2 id="index-title">Explore the projects</h2>
       <nav aria-label="All project showcases">
-        <a href="#bank">US Banking</a><a href="#health">NSW Health</a><a href="#cafe">Café Forecast</a><a href="#walmart">Walmart Forecasting</a><a href="#mental-health">Mental Health in Tech</a><a href="#heart-disease">Heart Disease Risk</a><a href="#cybercrime">Cybercrime Hotspots</a><a href="#flutter">Flutter Service App</a>
+        <a href="#workforce-analytics">Workforce Analytics</a><a href="#relay">Relay</a><a href="#bank">US Banking</a><a href="#health">NSW Health</a><a href="#cafe">Café Forecast</a><a href="#walmart">Walmart Forecasting</a><a href="#mental-health">Mental Health in Tech</a><a href="#heart-disease">Heart Disease Risk</a><a href="#cybercrime">Cybercrime Hotspots</a><a href="#flutter">Flutter Service App</a>
       </nav>
     </section>
     <section id="recent" aria-labelledby="recent-title">
-      <div class="section-heading"><h2 id="recent-title">Recent dashboards</h2></div>
+      <div class="section-heading"><h2 id="recent-title">Recent projects and dashboards</h2></div>
+      <article class="showcase survey" id="workforce-analytics" aria-labelledby="workforce-analytics-title">
+        <header>
+          <p class="label">Workforce reporting · SAP SuccessFactors · UKG Pro WFM</p>
+          <h3 id="workforce-analytics-title">Workforce Analytics Dashboard</h3>
+          <p>Built a browser dashboard that combines HR employee snapshots with workforce time totals to compare scheduled, worked, and overtime hours by department and site.</p>
+          <a href="https://github.com/avulayash/SAP-SuccessFactors-UKG-Workforce-Analytics">Dashboard source and setup</a>
+        </header>
+        <div class="retail-board">
+          <p class="label">Synthetic demo dataset</p>
+          <dl class="store-rank"><div><dt>Employees</dt><dd>480</dd></div><div><dt>Days covered</dt><dd>28</dd></div></dl>
+          <p>Import a prepared JSON extract, validate employee and daily records, and export filtered departmental totals to CSV.</p>
+        </div>
+      </article>
+      <article class="showcase spatial" id="relay" aria-labelledby="relay-title">
+        <header>
+          <p class="label">People systems · Reconciliation · Node.js and SQLite</p>
+          <h3 id="relay-title">Relay | SAP and UKG People Systems</h3>
+          <p>Built a simulated change workflow for a fictional hospitality group. In the demo, worker alignment improved from 307 of 320 to 320 of 320 after the venue correction and separate access remediation.</p>
+          <a href="https://github.com/avulayash/SAP-UKG-People-Systems-Analyst">Source and demo walkthrough</a>
+        </header>
+        <ol class="spatial-flow" aria-label="Simulated reconciliation workflow">
+          <li><strong>Reconcile</strong><span>Find 12 workers assigned to the wrong venue and one former worker with active access.</span></li>
+          <li><strong>Test and release</strong><span>Test the venue mapping, record simulated Payroll approval, and release the 12 updates together.</span></li>
+          <li><strong>Verify and audit</strong><span>Disable the former worker’s access, export the audit log, and demonstrate rollback of the venue change.</span></li>
+        </ol>
+      </article>
       <article class="result bank" id="bank" aria-labelledby="bank-title">
         <header class="result-intro">
           <p class="label">Python · SQLite · Power BI</p>
@@ -111,6 +137,7 @@
           <p class="label">Python · Forecasting · Power BI</p>
           <h3 id="cafe-title">Café Usage Forecast</h3>
           <p>Built a forecast and Power BI report that convert historical vending-machine sales into weekly stock targets and hourly staffing estimates. The selected model reduced weekly product forecast error from 48.97 to 47.22 units in an eight-week backtest.</p>
+          <div class="result-links"><a href="https://github.com/avulayash/cafe-demand-forecast">Repository &amp; Power BI project</a></div>
         </header>
         <div class="result-panel">
           <p class="result-period">Forecast · Dec 2026 to Dec 2027</p>
